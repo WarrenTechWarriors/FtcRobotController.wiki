@@ -14,7 +14,7 @@ If you are signed in to GitHub when you create a gist, the gist will be associat
 
 1. Sign in to GitHub.
 2. Navigate to your [gist home page](https://gist.github.com/).
-3. Type an optional description and name for your gist. For example, for the **Autonomous Push Bot**, type the name *PushBotAuto.java* for the filename and **A basic autonomous op mode** for the description.
+3. Type an optional description and name for your gist. For example, you can type the name *PushBotAuto.java* for the filename and **A basic autonomous op mode** for the description.
 
   ![Gist Name Desc Image](https://help.github.com/assets/images/help/gist/gist_name_description.png)
 
