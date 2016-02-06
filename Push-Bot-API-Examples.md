@@ -12,13 +12,12 @@ Right drive encoder | Keeps track of the number of times the right drive motor h
 
 ## Common **API** Examples ##
 
-### Move Forward ###
+### Drive Forward ###
 ```java
-// Move forward.
 set_drive_power(1.0f, 1.0f);
 ```
 
-### Move Backward ###
+### Drive Backward ###
 ```java
 set_drive_power(-1.0f, -1.0f);
 ```
