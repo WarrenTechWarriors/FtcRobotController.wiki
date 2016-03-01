@@ -19,7 +19,9 @@
 Calculations:
 
 There are approximately 115 rotations per inch so to travel 12 inches (1 foot) you should move approximately 1380 rotations per foot.
-[TO BE DETERMINED]: With the wheels moving in opposite directions, it takes X rotations of each wheel to turn 90 degrees.
+
+UPDATE!!!
+To turn the robot in any direction approximately 90 degrees, the wheels must move the same number of rotations in opposite directions. It takes approximately 3750 rotations to turn 90 degrees.
 
 HAPPY CODING!!!
 
