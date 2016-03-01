@@ -1,6 +1,6 @@
-# Homework Assignment (Leap Day)
+## Homework Assignment (Leap Day)
 
-## K - Turn
+### K - Turn
 
 ### Objective: The robot should drive forward for approximately 5 feet and then perform a K turn to turn around and return to its original position (facing the opposite direction).
 
